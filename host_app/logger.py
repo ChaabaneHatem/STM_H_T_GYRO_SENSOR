@@ -7,6 +7,7 @@ Format recu du STM32 :
   T=25.36 C | RH=48.12 % | GX=120 (2.10 dps) | GY=-34 (-0.60 dps) | GZ=5 (0.09 dps)
 
 Usage :
+  cd logger.py file location and excute this cmd in terminal:
   python logger.py --port COM3
   python logger.py --port COM3 --baud 115200 --output data.csv
 """
