@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"print\\('ok'\\)\")",
+      "Bash(py -3 -c \"print\\('ok'\\)\")"
+    ]
+  }
+}
